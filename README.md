@@ -61,6 +61,11 @@ The data architecture for this project follows Medallion Architecture **Bronze,*
 3. **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
 
 
+## 🌟 About Me
+
+Hi! I'm Samuel Chidiebere Nwokolo, a **Data Analyst**, and **SQL Developer**, passionate about turning raw data into meaningful insights. I work with tools like Excel, Power BI, and SQL to explore data, solve business problems, and communicate findings effectively. I'm committed to continuous improvement, sharing knowledge, and making data analytics accessible and engaging.
+
+
 
 
 
