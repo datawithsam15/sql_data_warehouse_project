@@ -23,7 +23,7 @@ This project involves:
 - Data Cleaning and Transformation
 - Data Modelling
 - Data Analytics
-- 
+  
 ## 🚀 Project Requirements
 
 ### Building the Data Warehouse (Data Engineering)
