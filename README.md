@@ -66,6 +66,11 @@ The data architecture for this project follows Medallion Architecture **Bronze,*
 ## 🌟 About Me
 
 Hi! I'm Samuel Chidiebere Nwokolo, a **Data Analyst**, and **SQL Developer**, passionate about turning raw data into meaningful insights. I work with tools like Excel, Power BI, and SQL to explore data, solve business problems, and communicate findings effectively. I'm committed to continuous improvement, sharing knowledge, and making data analytics accessible and engaging.
+I'm always open to connecting with fellow data enthusiasts, professionals, and learners.
+- LinkedIn: "LinkedIn Profile" (https://www.linkedin.com/in/nwokolo-samuel-c-477870372/)
+- GitHub: "GitHub Profile" (https://github.com/datawithsam15)
+
+Let's connect, learn, and grow together in the world of data!
 
 
 
